@@ -62,6 +62,7 @@ It also integrates with [Respackopts](https://modrinth.com/mod/respackopts) so y
 | <img src="https://cdn.modrinth.com/data/vuGFx44e/192346136bf85057e4602adade6eae5a324f7323.png" width="32"> | [Tool Stats](https://modrinth.com/mod/tool-stats) | ⬛ | ⬛ | ⬛ | ⬛ | ✅ |
 | <img src="https://cdn.modrinth.com/data/OCvCFPNR/7128828e20839f8a17b8d8455c4fffc94eadc951_96.webp" width="32"> | [Custom LAN](https://modrinth.com/mod/custom-lan) | ⬛ | ⬛ | ⬛ | ⬛ | ✅ |
 | <img src="https://cdn.modrinth.com/data/tpehi7ww/429ba22d212868940cdd82465df949ac51c9791e_96.webp" width="32"> | [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns) | ⬛ | ⬛ | ✅ | ⬛ | ⬛ |
+| <img src="https://cdn.modrinth.com/data/iLlwyhcZ/6d50a401bea51580939f225fdcac51b17ed652bd.webp" width="32"> | [Moog's Glow Up](https://modrinth.com/mod/moogs-glow-up) | ⬛ | ⬛ | ⬛ | ✅ | ⬛ |
 <!-- prettier-ignore-end -->
 
 ---
@@ -80,6 +81,6 @@ That incredible logo of Icons Compats is made by [Vixel](https://modrinth.com/us
 
 ![Permission](https://cdn.modrinth.com/data/cached_images/0acb0eb29b71cf34d9d1034707c098dcd23f7760.png)
 
-[![Kinetic Hosting](https://github.com/Fyoncle/Elysium-Days/blob/main/kinetic_banner.png?raw=true)](https://billing.kinetichosting.com/aff.php?aff=1616)
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://billing.kinetichosting.com/aff.php?aff=1616)
 
 </div>
